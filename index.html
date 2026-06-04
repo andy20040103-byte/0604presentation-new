@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>異位性皮膚炎：非類固醇外用藥膏解析</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">AD PBL Report</div>
+        <ul class="nav-links">
+            <li><a href="#intro">前言</a></li>
+            <li><a href="#tci">TCIs</a></li>
+            <li><a href="#pde4">PDE4</a></li>
+            <li><a href="#jak">JAK</a></li>
+            <li><a href="#ahr">AhR</a></li>
+            <li><a href="#conclusion">結論</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge-hero">PBL 專題報告</div>
+            <h1>異位性皮膚炎之<br><span class="highlight">非類固醇外用藥膏</span></h1>
+            <p>Steroid-Sparing Agents 選擇、藥理機制與臨床注意事項</p>
+            <a href="#intro" class="btn-primary">開始探索</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro" class="section">
+            <div class="container">
+                <div class="card intro-card">
+                    <h2>案例前言與動機</h2>
+                    <h3>👨‍⚕️ 臨床情境 (Case Background)</h3>
+                    <p>殷太太因長期使用局部皮質類固醇 (TCS) 治療異位性皮膚炎，已產生不可逆或難以忍受的副作用（如：皮膚萎縮、類固醇反彈）。醫師建議停用 TCS，改用「不含類固醇之外用製劑」(Steroid-sparing agents)。</p>
+                    
+                    <hr>
+                    
+                    <h3>🔬 病理機轉簡述 (Pathophysiology)</h3>
+                    <ul class="styled-list">
+                        <li><strong>皮膚屏障功能障礙：</strong> Filaggrin (FLG) 突變導致角質層水分流失 (TEWL) 增加、神經醯胺減少。</li>
+                        <li><strong>Th2 免疫偏移：</strong> 上皮細胞釋放的警報素 (Alarmins) 活化 Th2 細胞，釋放 IL-4, IL-13, IL-31。</li>
+                        <li><strong>慢性神經性搔癢：</strong> IL-31 等因子直接作用感覺神經元，引起「癢-抓-發炎」的惡性循環。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- TCI Section -->
+        <section id="tci" class="section bg-light">
+            <div class="container">
+                <span class="badge">第 1 類</span>
+                <h2>局部鈣調磷酸酶抑制劑 (TCIs)</h2>
+                <p class="subtitle">Tacrolimus & Pimecrolimus</p>
+                <div class="grid">
+                    <div class="card glass">
+                        <h3>🔬 藥理機制 (Mechanism)</h3>
+                        <img src="tcis-mechanism.jpg" alt="TCIs Mechanism" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <p>與巨噬素-12 (FKBP-12) 結合形成複合體，競爭性抑制<strong>鈣調磷酸酶 (Calcineurin)</strong>。<br><br>阻止活化 T 細胞核因子 (<strong>NFAT</strong>) 去磷酸化並轉移至細胞核，進而從源頭阻斷 IL-2, IL-4, IL-31 等促發炎細胞因子的轉錄。</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>⚕️ 臨床地位與注意事項</h3>
+                        <img src="tcis-drug.jpg" alt="TCIs Drug" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <ul class="styled-list">
+                            <li><strong>優勢：</strong>不會造成皮膚萎縮，是治療<strong>敏感部位 (臉部、眼瞼、皮膚皺褶)</strong> 的首選替代藥物。</li>
+                            <li><strong>副作用：</strong>高達半數患者初期會有局部灼熱刺痛感（因神經胜肽 Substance P 釋放）。</li>
+                            <li><strong>臨床技巧：</strong>建議塗抹前將藥膏冷藏 15-20 分鐘以減少刺痛感。</li>
+                            <li><strong>安全性：</strong>帶有罕見淋巴瘤/皮膚癌風險的黑框警告，但長期研究未見明確因果關係。</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="quiz-container" id="quiz-tci">
+                    <div class="quiz-header">
+                        <h3>📝 PBL 隨堂測驗</h3>
+                    </div>
+                    <p class="question">哪種類型的藥物最適合塗抹於臉部等敏感部位，且其主要機轉是阻斷 NFAT 入核？</p>
+                    <div class="options">
+                        <button class="option-btn" data-correct="false">A. PDE4 抑制劑</button>
+                        <button class="option-btn" data-correct="false">B. JAK 抑制劑</button>
+                        <button class="option-btn" data-correct="true">C. 鈣調磷酸酶抑制劑 (TCIs)</button>
+                        <button class="option-btn" data-correct="false">D. AhR 促效劑</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PDE4 Section -->
+        <section id="pde4" class="section">
+            <div class="container">
+                <span class="badge">第 2 類</span>
+                <h2>局部 PDE4 抑制劑</h2>
+                <p class="subtitle">Crisaborole, Roflumilast</p>
+                <div class="grid">
+                    <div class="card glass">
+                        <h3>🔬 藥理機制 (Mechanism)</h3>
+                        <img src="pde4-inhibitor.jpg" alt="PDE4 Mechanism" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <p>抑制 PDE4 酵素（免疫細胞內負責降解 cAMP 的酵素）。<br><br>導致細胞內 <strong>cAMP 濃度上升</strong>，活化蛋白激酶 A (PKA)。進而改變轉錄因子活性 (抑制 NF-κB)，減少促發炎因子 (TNF-α, IL-31) 並增加抗發炎因子 (IL-10)。</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>⚕️ 臨床地位與注意事項</h3>
+                        <img src="eucrisa.webp" alt="Eucrisa" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <ul class="styled-list">
+                            <li><strong>優勢：</strong>分子量極小 (<400 Da，尤其是 Crisaborole)，易穿透角質層。無類固醇副作用，也無 TCI 的致癌警語。</li>
+                            <li><strong>副作用：</strong>塗抹處的<strong>灼熱感和疼痛極為常見</strong>（臉部使用者高達 50% 報告疼痛），可能導致病患停藥。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quiz-pde4">
+                    <div class="quiz-header">
+                        <h3>📝 PBL 隨堂測驗</h3>
+                    </div>
+                    <p class="question">PDE4 抑制劑 (如 Crisaborole) 抑制酵素後，會導致細胞內的什麼物質濃度上升，進而產生抗發炎效果？</p>
+                    <div class="options">
+                        <button class="option-btn" data-correct="false">A. cGMP</button>
+                        <button class="option-btn" data-correct="false">B. Calcium (鈣離子)</button>
+                        <button class="option-btn" data-correct="true">C. cAMP</button>
+                        <button class="option-btn" data-correct="false">D. ATP</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JAK Section -->
+        <section id="jak" class="section bg-light">
+            <div class="container">
+                <span class="badge">第 3 類</span>
+                <h2>局部 JAK 抑制劑</h2>
+                <p class="subtitle">Ruxolitinib (JAK1/2), Delgocitinib (Pan-JAK)</p>
+                <div class="grid">
+                    <div class="card glass">
+                        <h3>🔬 藥理機制 (Mechanism)</h3>
+                        <img src="ruxolitinib-mechanism.png" alt="JAK Mechanism" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <p>阻斷 <strong>JAK-STAT 訊息傳遞路徑</strong>。<br><br>抑制 JAK 交叉磷酸化，使下游的 STAT 無法磷酸化與二聚化進入細胞核。直接從受體端阻斷多重 Th2 細胞因子，並能<strong>極迅速地阻斷 IL-31 介導的止癢神經訊號</strong>。</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>⚕️ 臨床地位與注意事項</h3>
+                        <img src="ruxolitinib.jpg" alt="Ruxolitinib" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <ul class="styled-list">
+                            <li><strong>優勢：</strong>止癢速度極快，對傳統治療無效的輕中度患者療效極佳。</li>
+                            <li><strong>給藥限制：</strong>因潛在全身性吸收疑慮，建議使用面積<strong>不超過體表面積 (BSA) 的 20%</strong>。</li>
+                            <li><strong>安全性：</strong>帶有與口服 JAK 抑制劑相同的<strong>黑框警告</strong> (嚴重感染、心血管事件、血栓、惡性腫瘤)。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quiz-jak">
+                    <div class="quiz-header">
+                        <h3>📝 PBL 隨堂測驗</h3>
+                    </div>
+                    <p class="question">關於局部 JAK 抑制劑 (如 Ruxolitinib) 的臨床描述，下列何者正確？</p>
+                    <div class="options">
+                        <button class="option-btn" data-correct="false">A. 可以大面積全身塗抹，無體表面積限制</button>
+                        <button class="option-btn" data-correct="true">B. 能極迅速阻斷 IL-31 介導的神經止癢訊號</button>
+                        <button class="option-btn" data-correct="false">C. 因屬局部無類固醇藥物，故無任何 FDA 黑框警告</button>
+                        <button class="option-btn" data-correct="false">D. 主要機轉是抑制細胞內的 Calcineurin</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AhR Section -->
+        <section id="ahr" class="section">
+            <div class="container">
+                <span class="badge">第 4 類</span>
+                <h2>芳香烴受體 (AhR) 促效劑</h2>
+                <p class="subtitle">Tapinarof</p>
+                <div class="grid">
+                    <div class="card glass">
+                        <h3>🔬 藥理機制 (Mechanism)</h3>
+                        <img src="tapinarof-mechanism.jpg" alt="AhR Mechanism" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <p>活化 AhR (一種配體依賴性的轉錄因子)。<br><br>下調 Th2/Th17 發炎反應。同時直接促進角質細胞中<strong>屏障蛋白 (如 Filaggrin, Loricrin)</strong> 的基因表達，並透過 Nrf2 路徑發揮抗氧化作用。</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>⚕️ 臨床地位與注意事項</h3>
+                        <img src="tapinarof.jpg" alt="Tapinarof" style="width:100%; border-radius:8px; margin: 15px 0; max-height: 250px; object-fit: contain;">
+                        <ul class="styled-list">
+                            <li><strong>優勢：</strong>具有「疾病修飾」(Disease-modifying) 的潛力，部分患者停藥後能維持較長的緩解期。</li>
+                            <li><strong>副作用：</strong>值得注意的是<strong>毛囊炎 (Folliculitis)</strong> 發生率較高（約 9-10%），以及可能引發頭痛。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quiz-ahr">
+                    <div class="quiz-header">
+                        <h3>📝 PBL 隨堂測驗</h3>
+                    </div>
+                    <p class="question">Tapinarof 作為 AhR 促效劑，除了免疫調節外，還能直接促進哪種皮膚屏障蛋白的表現？</p>
+                    <div class="options">
+                        <button class="option-btn" data-correct="true">A. Filaggrin (絲聚蛋白)</button>
+                        <button class="option-btn" data-correct="false">B. Collagen (膠原蛋白)</button>
+                        <button class="option-btn" data-correct="false">C. Elastin (彈性蛋白)</button>
+                        <button class="option-btn" data-correct="false">D. Melanin (黑色素)</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section id="conclusion" class="section bg-light">
+            <div class="container">
+                <div class="card intro-card text-center">
+                    <h2>總結與整合照護建議</h2>
+                    <br>
+                    <p>針對殷太太的具體症狀，由於已產生類固醇副作用：</p>
+                    <p>若病灶主要在<strong>臉頰或關節屈側</strong>，可優先選擇 <strong>TCI</strong> (衛教預冷處理)。若面積小且追求<strong>極速止癢</strong>，則可考慮 <strong>局部 JAK 抑制劑</strong>。</p>
+                    <br>
+                    <div class="alert">
+                        <strong>⚠️ 核心原則：</strong>無論使用哪一種非類固醇免疫調節藥物，都無法取代<strong>潤膚劑 (Emollients)</strong> 重建角質層屏障與減少水分流失的核心地位！必須持續且大量地使用。
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>台大醫學系 PBL 小組討論專題報告 | 參考文獻：UpToDate (Atopic dermatitis)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
